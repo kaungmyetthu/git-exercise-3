@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title>Keyword this</title>
+</head>
+<body>
+
+
+<script type="text/javascript">
+
+
+function talk(reaction,word){
+
+if(reaction == 'angry') { 
+if(word == 'long') { console.log(`I'am ${this.name},shut the fuck up and get out of here!`)}
+else if(word == 'short') { console.log(`${this.name},fuck off!`)}
+}
+else if(reaction == 'happy'){
+	if(word == 'long') { console.log(`Hello,my name is ${this.name},how can i help you?`)}
+		else if(word == 'short') { console.log(`My name is ${this.name}!`)}
+}
+}
+
+const me = {name:"Kaung Myat Thu"}
+const you = {name:"Kyaw Gyi"}
+
+talk.call(me,'angry','short')
+talk.call(you,'happy','long')
+
+
+</script>
+</body>
+</html>
